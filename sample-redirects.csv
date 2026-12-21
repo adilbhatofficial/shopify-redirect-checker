@@ -1,0 +1,5 @@
+Redirect from,Redirect to
+/old-coat,/products/winter-coat
+/old-bag,/retired-bag
+/retired-bag,/products/day-bag
+/old-brand,https://example.com/brand

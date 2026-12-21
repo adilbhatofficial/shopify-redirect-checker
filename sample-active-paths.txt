@@ -1,0 +1,3 @@
+# Synthetic inventory of active destinations on a new storefront.
+/products/winter-coat
+/products/day-bag
